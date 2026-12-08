@@ -7,15 +7,19 @@
     @keyframes twinkling { 40% { opacity: 1; } 50% { opacity: 0.55; } 60% { opacity: 1; } 70% { opacity: 0.55; } 80% { opacity: 1; } }
   </style>
   <defs>
-    <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="wave" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="100%" stop-color="#313244"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f5c2e7"/>
       <stop offset="50%" stop-color="#cba6f7"/>
-      <stop offset="100%" stop-color="#b4befe"/>
+      <stop offset="100%" stop-color="#89b4fa"/>
     </linearGradient>
   </defs>
 
   <g transform="translate(427, 65) scale(1, 1) translate(-427, -65)">
-    <path d="M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z" fill="url(#linear)" opacity="0.55">
+    <path d="M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z" fill="url(#wave)">
       <animate
         attributeName="d"
         dur="20s"
@@ -26,7 +30,7 @@
         begin="0s"
         values="M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z;M0 0L 0 75Q 213.5 90 427 70T 854 60L 854 0 Z;M0 0L 0 95Q 213.5 65 427 95T 854 60L 854 0 Z;M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z"/>
     </path>
-    <path d="M0 0L 0 65Q 213.5 110 427 80T 854 90L 854 0 Z" fill="url(#linear)" opacity="0.55">
+    <path d="M0 0L 0 65Q 213.5 110 427 80T 854 90L 854 0 Z" fill="#313244" opacity="0.6">
       <animate
         attributeName="d"
         dur="20s"
@@ -39,5 +43,6 @@
     </path>
   </g>
 
-  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="50%" class="text" style="fill:#1e1e2e;">END OF LINE</text>
+  <rect x="0" y="128" width="854" height="2" fill="url(#accent)" opacity="0.9"/>
+  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="50%" class="text" style="fill:#cba6f7;">END OF LINE</text>
 </svg>

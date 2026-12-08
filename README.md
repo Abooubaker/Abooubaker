@@ -1,10 +1,10 @@
 <!-- Profile README for github.com/Abooubaker/Abooubaker -->
-<!-- Theme: Serial Experiments Lain // The Wired · Catppuccin Mocha -->
+<!-- Theme: Serial Experiments Lain // The Wired · Catppuccin Mocha (dark) -->
 
 <div align="center">
 
 <!-- LAYER 00 // Purple Wired Header -->
-<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/header.svg?v=1" width="100%" alt="header banner" />
+<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/header.svg?v=2" width="100%" alt="header banner" />
 
 <!-- Animated subtitle -->
 <a href="https://git.io/typing-svg">
@@ -15,22 +15,20 @@
 
 <!-- Unified status badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Abooubaker&label=PROFILE%20VIEWS&color=8839ef&style=flat-square)
-![Kernel](https://img.shields.io/badge/KERNEL-ARCH%20LINUX-cba6f7?style=flat-square&labelColor=181825&logo=archlinux&logoColor=cba6f7)
-![Certification](https://img.shields.io/badge/CERT-CSWA%20SOLIDWORKS-b4befe?style=flat-square&labelColor=181825&logo=dassaultsystemes&logoColor=b4befe)
-![Status](https://img.shields.io/badge/STATUS-BUILDING-f5c2e7?style=flat-square&labelColor=181825&logo=git&logoColor=f5c2e7)
+![Kernel](https://img.shields.io/badge/KERNEL-ARCH%20LINUX-8839ef?style=flat-square&labelColor=181825&logo=archlinux&logoColor=cba6f7)
+![Certification](https://img.shields.io/badge/CERT-CSWA%20SOLIDWORKS-7287fd?style=flat-square&labelColor=181825&logo=dassaultsystemes&logoColor=b4befe)
+![Status](https://img.shields.io/badge/STATUS-BUILDING-ea76cb?style=flat-square&labelColor=181825&logo=git&logoColor=f5c2e7)
 
 </div>
 
-<!-- Ambient Wired backdrop: seamless 4s Catppuccin CRT loop -->
+<!-- Ambient Wired backdrop: seamless 4s dark Mocha/Lain CRT loop -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-loop.gif?v=2" width="100%" alt="Animated Wired CRT loop" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-loop.gif?v=3" width="100%" alt="Animated Wired CRT loop" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
-
-## `> LAYER_01 // who_am_i`
 
 > *“Precision isn’t a skill. It’s a lifestyle.”*
 
@@ -52,10 +50,8 @@ My tools don’t tremble, and my code doesn’t stutter.
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
-
-## `> LAYER_02 // tech_arsenal`
 
 <div align="center">
 
@@ -84,36 +80,34 @@ My tools don’t tremble, and my code doesn’t stutter.
   <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/photoshop.svg?v=1" width="42" height="42" alt="Photoshop" />
 </p>
 
-<!-- Matching pastel rectangles -->
+<!-- Matching dark Mocha chips -->
 <p align="center">
-  <img src="https://img.shields.io/badge/-C-cba6f7?style=flat-square" alt="C" />
-  <img src="https://img.shields.io/badge/-C%2B%2B-b4befe?style=flat-square" alt="C++" />
-  <img src="https://img.shields.io/badge/-Python-f5c2e7?style=flat-square" alt="Python" />
-  <img src="https://img.shields.io/badge/-Lua-cba6f7?style=flat-square" alt="Lua" />
-  <img src="https://img.shields.io/badge/-Assembly-b4befe?style=flat-square" alt="Assembly" />
-  <img src="https://img.shields.io/badge/-STM32-f5c2e7?style=flat-square" alt="STM32" />
-  <img src="https://img.shields.io/badge/-Arduino-cba6f7?style=flat-square" alt="Arduino" />
-  <img src="https://img.shields.io/badge/-Raspberry%20Pi-b4befe?style=flat-square" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/-Arch%20Linux-f5c2e7?style=flat-square" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/-Neovim-cba6f7?style=flat-square" alt="Neovim" />
-  <img src="https://img.shields.io/badge/-Bash-b4befe?style=flat-square" alt="Bash" />
-  <img src="https://img.shields.io/badge/-Git-f5c2e7?style=flat-square" alt="Git" />
-  <img src="https://img.shields.io/badge/-GitHub-cba6f7?style=flat-square" alt="GitHub" />
-  <img src="https://img.shields.io/badge/-KiCad-b4befe?style=flat-square" alt="KiCad" />
-  <img src="https://img.shields.io/badge/-CMake-f5c2e7?style=flat-square" alt="CMake" />
-  <img src="https://img.shields.io/badge/-SolidWorks%20CSWA-cba6f7?style=flat-square" alt="SolidWorks CSWA" />
-  <img src="https://img.shields.io/badge/-Blender-b4befe?style=flat-square" alt="Blender" />
-  <img src="https://img.shields.io/badge/-Photoshop-f5c2e7?style=flat-square" alt="Photoshop" />
-  <img src="https://img.shields.io/badge/-DaVinci%20Resolve-cba6f7?style=flat-square" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/-C-8839ef?style=flat-square" alt="C" />
+  <img src="https://img.shields.io/badge/-C%2B%2B-7287fd?style=flat-square" alt="C++" />
+  <img src="https://img.shields.io/badge/-Python-ea76cb?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/-Lua-8839ef?style=flat-square" alt="Lua" />
+  <img src="https://img.shields.io/badge/-Assembly-7287fd?style=flat-square" alt="Assembly" />
+  <img src="https://img.shields.io/badge/-STM32-ea76cb?style=flat-square" alt="STM32" />
+  <img src="https://img.shields.io/badge/-Arduino-8839ef?style=flat-square" alt="Arduino" />
+  <img src="https://img.shields.io/badge/-Raspberry%20Pi-7287fd?style=flat-square" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/-Arch%20Linux-ea76cb?style=flat-square" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/-Neovim-8839ef?style=flat-square" alt="Neovim" />
+  <img src="https://img.shields.io/badge/-Bash-7287fd?style=flat-square" alt="Bash" />
+  <img src="https://img.shields.io/badge/-Git-ea76cb?style=flat-square" alt="Git" />
+  <img src="https://img.shields.io/badge/-GitHub-8839ef?style=flat-square" alt="GitHub" />
+  <img src="https://img.shields.io/badge/-KiCad-7287fd?style=flat-square" alt="KiCad" />
+  <img src="https://img.shields.io/badge/-CMake-ea76cb?style=flat-square" alt="CMake" />
+  <img src="https://img.shields.io/badge/-SolidWorks%20CSWA-8839ef?style=flat-square" alt="SolidWorks CSWA" />
+  <img src="https://img.shields.io/badge/-Blender-7287fd?style=flat-square" alt="Blender" />
+  <img src="https://img.shields.io/badge/-Photoshop-ea76cb?style=flat-square" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/-DaVinci%20Resolve-8839ef?style=flat-square" alt="DaVinci Resolve" />
 </p>
 
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
-
-## `> LAYER_03 // what_i_do`
 
 | Domain                  | What it means                                                                                 |
 | ----------------------- | --------------------------------------------------------------------------------------------- |
@@ -126,10 +120,8 @@ My tools don’t tremble, and my code doesn’t stutter.
 | **Linux**               | Arch user. I configure my own system and I like it that way                                   |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
-
-## `> LAYER_04 // wired_signal_trace`
 
 <div align="center">
 
@@ -143,8 +135,6 @@ My tools don’t tremble, and my code doesn’t stutter.
 <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/lain-wired.gif?v=1" width="360" alt="Lain Iwakura, Serial Experiments Lain" />
 <br/>
 <sub><i>“And you, what do you see in the Wired?”</i></sub>
-<br/>
-<sub><a href="https://tenor.com/view/lain-lain-iwakura-serial-experiments-lain-wires-wired-gif-1481475804337586659">GIF via Tenor</a></sub>
 
 <br/>
 
@@ -157,10 +147,8 @@ My tools don’t tremble, and my code doesn’t stutter.
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
-
-## `> LAYER_05 // connect`
 
 <div align="center">
 
@@ -173,6 +161,6 @@ My tools don’t tremble, and my code doesn’t stutter.
 <br/>
 
 <!-- Catppuccin Wired Footer -->
-<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/footer.svg?v=1" width="100%" alt="End of line" />
+<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/footer.svg?v=2" width="100%" alt="End of line" />
 
 </div>
