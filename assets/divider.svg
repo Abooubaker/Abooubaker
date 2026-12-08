@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Animated divider">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#cba6f7" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#cba6f7" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#cba6f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dot">
+      <stop offset="0" stop-color="#f5c2e7"/>
+      <stop offset=".4" stop-color="#b4befe" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#b4befe" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="11.5" width="1200" height="1" fill="url(#line)"/>
+  <circle cx="600" cy="12" r="3.5" fill="#1e1e2e" stroke="#cba6f7" stroke-opacity=".7">
+    <animate attributeName="stroke-opacity" values="0.4;0.9;0.4" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="-40" cy="12" rx="36" ry="5" fill="url(#dot)">
+    <animate attributeName="cx" values="-40;1240" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="1240" cy="12" rx="26" ry="4" fill="url(#dot)" opacity=".6">
+    <animate attributeName="cx" values="1240;-40" dur="7s" repeatCount="indefinite"/>
+  </ellipse>
+</svg>

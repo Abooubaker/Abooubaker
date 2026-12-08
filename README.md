@@ -1,32 +1,34 @@
 <!-- Profile README for github.com/Abooubaker/Abooubaker -->
-<!-- Theme: Serial Experiments Lain // The Wired & Copland OS -->
+<!-- Theme: Serial Experiments Lain // The Wired · Catppuccin Mocha -->
 
 <div align="center">
 
-<!-- LAYER 00 // Animated Wired Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050508,45:2d0718,80:0e2b38,100:050508&height=250&section=header&text=ABU%20BAKER&fontSize=62&fontColor=e6f7ff&animation=twinkling&fontAlignY=38&desc=LAYER%2000%20%E2%94%82%20MECHATRONICS%20ENGINEER&descAlignY=58&descSize=17&descColor=00F0FF" alt="Abu Baker — Mechatronics Engineer" />
+<!-- LAYER 00 // Purple Wired Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:7C3AED,100:A855F7&height=230&section=header&text=ABU%20BAKER&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Mechatronics%20Engineer%20%C2%B7%20Embedded%20Systems%20%C2%B7%20CAD%20%26%203D&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="header banner" />
 
-<!-- Animated NAVI Terminal Boot Sequence -->
+<!-- Animated subtitle -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=Present+day%2C+present+time...;Connecting+to+the+Wired+%5BArch+Linux%5D...;Precision+isn%E2%80%99t+a+skill.+It%E2%80%99s+a+lifestyle.;Embedded+Systems+%7C+Firmware+%7C+CAD+%7C+Blender+3D;I+use+Arch%2C+btw.;Code+that+doesn%E2%80%99t+stutter." alt="NAVI terminal boot sequence" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=CBA6F7&center=true&vCenter=true&width=860&lines=Mechatronics+Engineer;Embedded+Systems+%C2%B7+Firmware+%C2%B7+CAD+%C2%B7+3D;STM32+%C2%B7+C%2FC%2B%2B+%C2%B7+SolidWorks+%C2%B7+Blender;I+use+Arch%2C+btw.;Precision+isn%E2%80%99t+a+skill.+It%E2%80%99s+a+lifestyle." alt="typing SVG" />
 </a>
 
 <br/>
 
-<!-- Unified Status & Company Badges -->
-![Wired Nodes](https://komarev.com/ghpvc/?username=Abooubaker&label=WIRED%20NODES&color=ff003c&style=flat-square)
-![Kernel](https://img.shields.io/badge/KERNEL-ARCH%20LINUX-0b0d13?style=flat-square&logo=archlinux&logoColor=00F0FF)
-![Certification](https://img.shields.io/badge/CERT-CSWA%20SOLIDWORKS-0b0d13?style=flat-square&logo=dassaultsystemes&logoColor=00F0FF)
-![Daemon](https://img.shields.io/badge/DAEMON-BUILDING-0b0d13?style=flat-square&color=00F0FF&labelColor=0b0d13)
+<!-- Unified status badges -->
+![Profile Views](https://komarev.com/ghpvc/?username=Abooubaker&label=PROFILE%20VIEWS&color=8839ef&style=flat-square)
+![Kernel](https://img.shields.io/badge/KERNEL-ARCH%20LINUX-cba6f7?style=flat-square&labelColor=181825&logo=archlinux&logoColor=cba6f7)
+![Certification](https://img.shields.io/badge/CERT-CSWA%20SOLIDWORKS-b4befe?style=flat-square&labelColor=181825&logo=dassaultsystemes&logoColor=b4befe)
+![Status](https://img.shields.io/badge/STATUS-BUILDING-f5c2e7?style=flat-square&labelColor=181825&logo=git&logoColor=f5c2e7)
 
 </div>
 
-<!-- Ambient Wired backdrop: seamless 4s CRT loop -->
+<!-- Ambient Wired backdrop: seamless 4s Catppuccin CRT loop -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-loop.gif?v=1" width="100%" alt="Animated Wired CRT loop" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-loop.gif?v=2" width="100%" alt="Animated Wired CRT loop" />
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+</div>
 
 ## `> LAYER_01 // who_am_i`
 
@@ -49,40 +51,66 @@ My tools don’t tremble, and my code doesn’t stutter.
  └────────────────────────────────────────────────────────┘
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
+</div>
 
 ## `> LAYER_02 // tech_arsenal`
 
-### Languages & Embedded
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,lua&theme=dark" alt="C, C++, Python, Lua" />
-  <img src="https://img.shields.io/badge/Assembly-ASM-0b0d13?style=flat-square&logo=gnu&logoColor=00F0FF" alt="Assembly" />
-  <img src="https://img.shields.io/badge/STM32-ARM%20Cortex--M-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-</p>
-
-### Systems & Tooling
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,arch,bash,git,github,neovim&theme=dark" alt="Linux, Arch, Bash, Git, GitHub, Neovim" />
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
-</p>
-
-### Design, 3D & Creative
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ps,blender&theme=dark" alt="Photoshop, Blender" />
-  <img src="https://img.shields.io/badge/SolidWorks-CSWA-E2231A?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks CSWA" />
-  <img src="https://img.shields.io/badge/Blender-3D%20Modelling%20%26%20Rendering-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender 3D" />
-  <img src="https://img.shields.io/badge/DaVinci%20Resolve-Motion%20Graphics-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
-</p>
-
-<!-- Flowing data stream divider -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/data-stream.svg?v=1" width="100%" alt="Animated data stream divider" />
+
+<!-- Unified Catppuccin logo wall -->
+<p align="center">
+  <img src="https://cdn.simpleicons.org/c/cba6f7" width="42" height="42" alt="C" />
+  <img src="https://cdn.simpleicons.org/cplusplus/b4befe" width="42" height="42" alt="C++" />
+  <img src="https://cdn.simpleicons.org/python/f5c2e7" width="42" height="42" alt="Python" />
+  <img src="https://cdn.simpleicons.org/lua/cba6f7" width="42" height="42" alt="Lua" />
+  <img src="https://cdn.simpleicons.org/stmicroelectronics/b4befe" width="42" height="42" alt="STM32" />
+  <img src="https://cdn.simpleicons.org/arduino/f5c2e7" width="42" height="42" alt="Arduino" />
+  <img src="https://cdn.simpleicons.org/raspberrypi/cba6f7" width="42" height="42" alt="Raspberry Pi" />
+  <img src="https://cdn.simpleicons.org/archlinux/b4befe" width="42" height="42" alt="Arch Linux" />
+  <img src="https://cdn.simpleicons.org/neovim/f5c2e7" width="42" height="42" alt="Neovim" />
+</p>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/gnubash/cba6f7" width="42" height="42" alt="Bash" />
+  <img src="https://cdn.simpleicons.org/git/b4befe" width="42" height="42" alt="Git" />
+  <img src="https://cdn.simpleicons.org/github/f5c2e7" width="42" height="42" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/kicad/cba6f7" width="42" height="42" alt="KiCad" />
+  <img src="https://cdn.simpleicons.org/cmake/b4befe" width="42" height="42" alt="CMake" />
+  <img src="https://cdn.simpleicons.org/blender/f5c2e7" width="42" height="42" alt="Blender" />
+  <img src="https://cdn.simpleicons.org/davinciresolve/cba6f7" width="42" height="42" alt="DaVinci Resolve" />
+  <img src="https://cdn.simpleicons.org/dassaultsystemes/b4befe" width="42" height="42" alt="SolidWorks" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/photoshop.svg?v=1" width="42" height="42" alt="Photoshop" />
+</p>
+
+<!-- Matching pastel rectangles -->
+<p align="center">
+  <img src="https://img.shields.io/badge/-C-cba6f7?style=flat-square" alt="C" />
+  <img src="https://img.shields.io/badge/-C%2B%2B-b4befe?style=flat-square" alt="C++" />
+  <img src="https://img.shields.io/badge/-Python-f5c2e7?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/-Lua-cba6f7?style=flat-square" alt="Lua" />
+  <img src="https://img.shields.io/badge/-Assembly-b4befe?style=flat-square" alt="Assembly" />
+  <img src="https://img.shields.io/badge/-STM32-f5c2e7?style=flat-square" alt="STM32" />
+  <img src="https://img.shields.io/badge/-Arduino-cba6f7?style=flat-square" alt="Arduino" />
+  <img src="https://img.shields.io/badge/-Raspberry%20Pi-b4befe?style=flat-square" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/-Arch%20Linux-f5c2e7?style=flat-square" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/-Neovim-cba6f7?style=flat-square" alt="Neovim" />
+  <img src="https://img.shields.io/badge/-Bash-b4befe?style=flat-square" alt="Bash" />
+  <img src="https://img.shields.io/badge/-Git-f5c2e7?style=flat-square" alt="Git" />
+  <img src="https://img.shields.io/badge/-GitHub-cba6f7?style=flat-square" alt="GitHub" />
+  <img src="https://img.shields.io/badge/-KiCad-b4befe?style=flat-square" alt="KiCad" />
+  <img src="https://img.shields.io/badge/-CMake-f5c2e7?style=flat-square" alt="CMake" />
+  <img src="https://img.shields.io/badge/-SolidWorks%20CSWA-cba6f7?style=flat-square" alt="SolidWorks CSWA" />
+  <img src="https://img.shields.io/badge/-Blender-b4befe?style=flat-square" alt="Blender" />
+  <img src="https://img.shields.io/badge/-Photoshop-f5c2e7?style=flat-square" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/-DaVinci%20Resolve-cba6f7?style=flat-square" alt="DaVinci Resolve" />
+</p>
+
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
 </div>
 
 ## `> LAYER_03 // what_i_do`
@@ -97,9 +125,8 @@ My tools don’t tremble, and my code doesn’t stutter.
 | **Visuals & 3D**        | Blender 3D modelling & rendering, Photoshop manipulation, and DaVinci Resolve motion graphics |
 | **Linux**               | Arch user. I configure my own system and I like it that way                                   |
 
-<!-- CRT signal strip: noise flicker, moving scan band, blinking cursor -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/signal-strip.svg?v=1" width="100%" alt="Animated CRT signal strip" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
 </div>
 
 ## `> LAYER_04 // wired_signal_trace`
@@ -107,8 +134,17 @@ My tools don’t tremble, and my code doesn’t stutter.
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=700&color=FF003C&center=true&vCenter=true&width=620&lines=Signal+acquired.+Tracing+contributions+across+the+Wired...;Every+commit+leaves+a+pulse.;The+network+remembers." alt="Signal trace" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=700&color=F5C2E7&center=true&vCenter=true&width=620&lines=Signal+acquired.+Tracing+contributions+across+the+Wired...;Every+commit+leaves+a+pulse.;The+network+remembers." alt="Signal trace" />
 </a>
+
+<br/>
+
+<!-- Lain // alter ego -->
+<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/lain-wired.gif?v=1" width="360" alt="Lain Iwakura, Serial Experiments Lain" />
+<br/>
+<sub><i>“And you, what do you see in the Wired?”</i></sub>
+<br/>
+<sub><a href="https://tenor.com/view/lain-lain-iwakura-serial-experiments-lain-wires-wired-gif-1481475804337586659">GIF via Tenor</a></sub>
 
 <br/>
 
@@ -120,24 +156,23 @@ My tools don’t tremble, and my code doesn’t stutter.
 
 </div>
 
-<!-- Node network: drifting pulses and flowing connections -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-nodes.svg?v=1" width="100%" alt="Animated Wired node network" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=1" width="100%" alt="Animated divider" />
 </div>
 
 ## `> LAYER_05 // connect`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Abooubaker-0b0d13?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/Abooubaker)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Bsaiso-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-bsaiso-a56023321/)
-[![Instagram](https://img.shields.io/badge/Instagram-%40abo__baker__e-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abo_baker_e/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B962%2077%20041%206763-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962770416763)
-[![YouTube](https://img.shields.io/badge/YouTube-%40AboBaker--e-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AboBaker-e)
+[![GitHub](https://img.shields.io/badge/GitHub-Abooubaker-181825?style=for-the-badge&logo=github&logoColor=cdd6f4)](https://github.com/Abooubaker)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Bsaiso-89b4fa?style=for-the-badge&logo=linkedin&logoColor=1e1e2e)](https://www.linkedin.com/in/abdullah-bsaiso-a56023321/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40abo__baker__e-f5c2e7?style=for-the-badge&logo=instagram&logoColor=1e1e2e)](https://www.instagram.com/abo_baker_e/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B962%2077%20041%206763-a6e3a1?style=for-the-badge&logo=whatsapp&logoColor=1e1e2e)](https://wa.me/962770416763)
+[![YouTube](https://img.shields.io/badge/YouTube-%40AboBaker--e-f38ba8?style=for-the-badge&logo=youtube&logoColor=1e1e2e)](https://www.youtube.com/@AboBaker-e)
 
 <br/>
 
-<!-- Animated Wired Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050508,45:0e2b38,80:2d0718,100:050508&height=140&section=footer&text=END%20OF%20LINE&fontSize=22&fontColor=00F0FF&animation=twinkling" alt="End of line" />
+<!-- Catppuccin Wired Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:7C3AED,100:6366F1&height=130&section=footer&text=END%20OF%20LINE&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%" alt="End of line" />
 
 </div>
