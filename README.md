@@ -21,6 +21,11 @@
 
 </div>
 
+<!-- Ambient Wired backdrop: drifting grid, twinkling nodes, scanline sweep -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-grid.svg?v=1" width="100%" alt="Animated Wired grid backdrop" />
+</div>
+
 ---
 
 ## `> LAYER_01 // who_am_i`
@@ -75,7 +80,10 @@ My tools don’t tremble, and my code doesn’t stutter.
   <img src="https://img.shields.io/badge/DaVinci%20Resolve-Motion%20Graphics-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
 </p>
 
----
+<!-- Flowing data stream divider -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/data-stream.svg?v=1" width="100%" alt="Animated data stream divider" />
+</div>
 
 ## `> LAYER_03 // what_i_do`
 
@@ -89,7 +97,10 @@ My tools don’t tremble, and my code doesn’t stutter.
 | **Visuals & 3D**        | Blender 3D modelling & rendering, Photoshop manipulation, and DaVinci Resolve motion graphics |
 | **Linux**               | Arch user. I configure my own system and I like it that way                                   |
 
----
+<!-- CRT signal strip: noise flicker, moving scan band, blinking cursor -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/signal-strip.svg?v=1" width="100%" alt="Animated CRT signal strip" />
+</div>
 
 ## `> LAYER_04 // wired_signal_trace`
 
@@ -109,7 +120,10 @@ My tools don’t tremble, and my code doesn’t stutter.
 
 </div>
 
----
+<!-- Node network: drifting pulses and flowing connections -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-nodes.svg?v=1" width="100%" alt="Animated Wired node network" />
+</div>
 
 ## `> LAYER_05 // connect`
 
