@@ -4,7 +4,7 @@
 <div align="center">
 
 <!-- LAYER 00 // Purple Wired Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:7C3AED,100:A855F7&height=230&section=header&text=ABU%20BAKER&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Mechatronics%20Engineer%20%C2%B7%20Embedded%20Systems%20%C2%B7%20CAD%20%26%203D&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="header banner" />
+<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/header.svg?v=1" width="100%" alt="header banner" />
 
 <!-- Animated subtitle -->
 <a href="https://git.io/typing-svg">
@@ -173,6 +173,6 @@ My tools don’t tremble, and my code doesn’t stutter.
 <br/>
 
 <!-- Catppuccin Wired Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:7C3AED,100:6366F1&height=130&section=footer&text=END%20OF%20LINE&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%" alt="End of line" />
+<img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/footer.svg?v=1" width="100%" alt="End of line" />
 
 </div>

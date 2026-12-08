@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="854" height="130" viewBox="0 0 854 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="End of line">
+  <style>
+    .text { font-size: 22px; font-weight: 700; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"; }
+    path { transform: rotate(180deg); transform-origin: 50% 50%; }
+    .text { animation: twinkling 4s ease-in-out infinite; }
+    @keyframes twinkling { 40% { opacity: 1; } 50% { opacity: 0.55; } 60% { opacity: 1; } 70% { opacity: 0.55; } 80% { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5c2e7"/>
+      <stop offset="50%" stop-color="#cba6f7"/>
+      <stop offset="100%" stop-color="#b4befe"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(427, 65) scale(1, 1) translate(-427, -65)">
+    <path d="M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z" fill="url(#linear)" opacity="0.55">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="0s"
+        values="M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z;M0 0L 0 75Q 213.5 90 427 70T 854 60L 854 0 Z;M0 0L 0 95Q 213.5 65 427 95T 854 60L 854 0 Z;M0 0L 0 50Q 213.5 90 427 60T 854 85L 854 0 Z"/>
+    </path>
+    <path d="M0 0L 0 65Q 213.5 110 427 80T 854 90L 854 0 Z" fill="url(#linear)" opacity="0.55">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="-10s"
+        values="M0 0L 0 65Q 213.5 110 427 80T 854 90L 854 0 Z;M0 0L 0 80Q 213.5 50 427 50T 854 70L 854 0 Z;M0 0L 0 75Q 213.5 55 427 80T 854 95L 854 0 Z;M0 0L 0 65Q 213.5 110 427 80T 854 90L 854 0 Z"/>
+    </path>
+  </g>
+
+  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="50%" class="text" style="fill:#1e1e2e;">END OF LINE</text>
+</svg>
