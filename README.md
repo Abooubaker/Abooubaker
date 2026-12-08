@@ -21,9 +21,9 @@
 
 </div>
 
-<!-- Ambient Wired backdrop: drifting grid, twinkling nodes, scanline sweep -->
+<!-- Ambient Wired backdrop: seamless 4s CRT loop -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-grid.svg?v=1" width="100%" alt="Animated Wired grid backdrop" />
+  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/wired-loop.gif?v=1" width="100%" alt="Animated Wired CRT loop" />
 </div>
 
 ---
