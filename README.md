@@ -30,29 +30,6 @@
   <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
 
-> *“Precision isn’t a skill. It’s a lifestyle.”*
-
-A mechatronics engineer forged in routine, structure, and calculated silence.  
-I build machines the way others write stories, with intent, logic, and zero hesitation.  
-My tools don’t tremble, and my code doesn’t stutter.
-
-```text
- ┌────────────────────────────────────────────────────────┐
- │  COPLAND OS // NAVI TERMINAL — NODE: ABOOUBAKER        │
- ├────────────────────────────────────────────────────────┤
- │  name       : Abu Baker                                │
- │  field      : Mechatronics Engineering                 │
- │  cert       : CSWA (SolidWorks Associate)              │
- │  daily      : Arch Linux, Neovim, a soldering iron     │
- │               and too much coffee                      │
- │  philosophy : measure twice, commit once               │
- └────────────────────────────────────────────────────────┘
-```
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
-</div>
-
 <div align="center">
 
 <!-- Unified Catppuccin logo wall -->
