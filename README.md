@@ -105,21 +105,6 @@ My tools don’t tremble, and my code doesn’t stutter.
 
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
-</div>
-
-| Domain                  | What it means                                                                                 |
-| ----------------------- | --------------------------------------------------------------------------------------------- |
-| **Embedded & Firmware** | Bare-metal and register-level work on STM32 in C, C++ and Assembly                            |
-| **System Design**       | Architecting hardware and software as one coherent machine                                    |
-| **Machine Learning**    | Models that sit alongside the hardware: sensing, inference, control                           |
-| **Electronics**         | Circuit design, electrical work, precision soldering                                          |
-| **Mechanical CAD**      | SolidWorks modelling, certified at CSWA level                                                 |
-| **Visuals & 3D**        | Blender 3D modelling & rendering, Photoshop manipulation, and DaVinci Resolve motion graphics |
-| **Linux**               | Arch user. I configure my own system and I like it that way                                   |
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/Abooubaker/Abooubaker/main/assets/divider.svg?v=2" width="100%" alt="Animated divider" />
 </div>
 
