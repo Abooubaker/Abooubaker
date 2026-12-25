@@ -8,7 +8,7 @@
 
 <!-- Animated subtitle -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=CBA6F7&center=true&vCenter=true&width=860&lines=Mechatronics+Engineer;Embedded+Systems+%C2%B7+Firmware+%C2%B7+CAD+%C2%B7+3D;STM32+%C2%B7+C%2FC%2B%2B+%C2%B7+SolidWorks+%C2%B7+Blender;I+use+Arch%2C+btw.;Precision+isn%E2%80%99t+a+skill.+It%E2%80%99s+a+lifestyle." alt="typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?cfont=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=CBA6F7&center=true&vCenter=true&width=860&lines=Mechatronics+Engineer;Embedded+Systems+%C2%B7+Firmware+%C2%B7+CAD+%C2%B7+3D;STM32+%C2%B7+C%2FC%2B%2B+%C2%B7+SolidWorks+%C2%B7+Blender;I+use+Arch%2C+btw.;Precision+isn%E2%80%99t+a+skill.+It%E2%80%99s+a+lifestyle." alt="typing SVG" />
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 <!-- Unified status badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Abooubaker&label=PROFILE%20VIEWS&color=8839ef&style=flat-square)
 ![Kernel](https://img.shields.io/badge/KERNEL-ARCH%20LINUX-8839ef?style=flat-square&labelColor=181825&logo=archlinux&logoColor=cba6f7)
-![Certification](https://img.shields.io/badge/CERT-CSWA%20SOLIDWORKS-7287fd?style=flat-square&labelColor=181825&logo=dassaultsystemes&logoColor=b4befe)
+![Certification](https://img.shields.io/badge/CERT-cswp%20SOLIDWORKS-7287fd?style=flat-square&labelColor=181825&logo=dassaultsystemes&logoColor=b4befe)
 ![Status](https://img.shields.io/badge/STATUS-BUILDING-ea76cb?style=flat-square&labelColor=181825&logo=git&logoColor=f5c2e7)
 
 </div>
@@ -74,7 +74,7 @@
   <img src="https://img.shields.io/badge/-GitHub-8839ef?style=flat-square" alt="GitHub" />
   <img src="https://img.shields.io/badge/-KiCad-7287fd?style=flat-square" alt="KiCad" />
   <img src="https://img.shields.io/badge/-CMake-ea76cb?style=flat-square" alt="CMake" />
-  <img src="https://img.shields.io/badge/-SolidWorks%20CSWA-8839ef?style=flat-square" alt="SolidWorks CSWA" />
+  <img src="https://img.shields.io/badge/-SolidWorks%20cswp-8839ef?style=flat-square" alt="SolidWorks cswp" />
   <img src="https://img.shields.io/badge/-Blender-7287fd?style=flat-square" alt="Blender" />
   <img src="https://img.shields.io/badge/-Photoshop-ea76cb?style=flat-square" alt="Photoshop" />
   <img src="https://img.shields.io/badge/-DaVinci%20Resolve-8839ef?style=flat-square" alt="DaVinci Resolve" />
